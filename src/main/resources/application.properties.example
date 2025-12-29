@@ -1,0 +1,23 @@
+spring.application.name=studentimages3bucket
+
+# Database Configuration
+spring.datasource.url=jdbc:postgresql://localhost:5433/studentdb
+spring.datasource.username=postgres
+spring.datasource.password=your-database-password
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# ===============================
+# AWS S3 Configuration
+# ===============================
+app.s3.bucket=your-bucket-name
+app.s3.region=us-east-2
+
+# Increase file upload limits
+spring.servlet.multipart.max-file-size=20MB
+spring.servlet.multipart.max-request-size=20MB
+
+spring.docker.compose.enabled=false
+
